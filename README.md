@@ -24,4 +24,4 @@ Found a mistake, a dead link or a claim that is out of date? Open an issue or a 
 
 ## License
 
-The text and code samples are licensed under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). You can copy, adapt and share them, including commercially, as long as you credit Learn Agentic Patterns and link back to this repo.
+The text and code samples are licensed under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). Copyright (c) 2026 Learn Agentic Patterns. You can copy, adapt and share them, including commercially, as long as you credit Learn Agentic Patterns and link back to this repo.
